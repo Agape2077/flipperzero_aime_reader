@@ -32,6 +32,7 @@ aime_bridge/
 | SBZV/SDDF | COM10 | FeliCa,MIFARE | 38400 |
 | SDBT | COM12 | FeliCa,MIFARE | 38400 |
 
+For other title:I never tested,you can check `config_common.json > aime > unit > port` to change com port and hope it works....
 
 open and modify your `XXgatools.ini`
 ```ini
