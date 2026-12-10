@@ -23,6 +23,15 @@ aime_bridge/
 ```
 
 ## usage
+### Supported title:
+| title | default COM port | supported card | default baudrate |
+| - | - | - | - |
+| SDDT/SDEZ | COM1 | FeliCa,MIFARE | 115200 |
+| SDEY | COM2 | MIFARE | 38400 |
+| SDHD | COM4 | FeliCa,MIFARE | cvt=38400,sp=115200 |
+| SBZV/SDDF | COM10 | FeliCa,MIFARE | 38400 |
+| SDBT | COM12 | FeliCa,MIFARE | 38400 |
+
 
 open and modify your `XXgatools.ini`
 ```ini
